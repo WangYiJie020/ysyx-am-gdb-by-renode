@@ -1,5 +1,7 @@
 # 利用 Renode 调试 AM 程序
 
+![demo](./demo.png)
+
 ## 问题来源
 
 通过在 npc/nemu 的仿真中接入 gdbstub 来支持 gdb 调试，如果需要支持完整的 gdb 调试功能
